@@ -64,4 +64,3 @@ Não se trata apenas de escrever código, mas de desenvolver a capacidade de res
 **Planeje. Estude. Pratique. Evolua.**
 
 
-![Rotina Semanal](assets/rotina-semanal.png)
