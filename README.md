@@ -1,66 +1,169 @@
-# Projeto_30_Dias
-# 💻 Plano de Desenvolvimento
+# 💻 DEV SPRINT | 30 DIAS
 
-Projeto de desenvolvimento em dupla com duração de **30 dias**, criado para fortalecer conhecimentos em programação, aprender novas tecnologias e desenvolver projetos práticos.
+Desafio de desenvolvimento em dupla, focado em aprimorar habilidades de programação, aprender novas tecnologias e construir projetos práticos.
 
-O objetivo é manter uma rotina consistente de estudos e desenvolvimento, combinando exercícios de CRUD, novos conteúdos e projetos semanais.
+O objetivo é evoluir gradualmente do Frontend ao Backend, aplicando os conhecimentos em sistemas reais.
 
 ## 🎯 Objetivos
 
-- Aprimorar a lógica de programação.
-- Desenvolver sistemas utilizando CRUD.
+- Praticar desenvolvimento de sistemas CRUD.
 - Aprender novos conceitos e tecnologias.
-- Construir projetos práticos semanalmente.
-- Desenvolver experiência trabalhando em equipe.
-- Registrar a evolução utilizando Git e GitHub.
+- Desenvolver projetos práticos.
+- Evoluir na lógica de programação.
+- Trabalhar em equipe utilizando Git e GitHub.
+- Construir aplicações completas.
 
-## 📅 Rotina semanal
+---
 
-| Dia | Atividade | Descrição |
-|:---:|:---|:---|
-| Segunda-feira | CRUD | Desenvolver funcionalidades do sistema. |
-| Terça-feira | CRUD | Continuar o desenvolvimento e resolver bugs. |
-| Quarta-feira | CRUD | Finalizar o CRUD e testar o sistema. |
-| Quinta-feira | Conteúdo novo | Estudar um novo conceito ou tecnologia. |
-| Sexta-feira | Conteúdo novo | Praticar e aprofundar o conteúdo estudado. |
-| Sábado | Projeto | Desenvolver um projeto utilizando os conhecimentos adquiridos. |
-| Domingo | Projeto | Finalizar, testar e publicar o projeto. |
+# 📅 Cronograma de desenvolvimento
 
-## 📚 Organização dos estudos
+## 🟦 Semana 01 | Fundamentos de Sistemas
 
-A rotina semanal permanece fixa, mas os conteúdos estudados e os desafios de programação evoluem ao longo do mês.
+**Dia 01 | CRUD 01**
+- Sistema de gerenciamento de estoque.
 
-- **CRUD:** prática contínua de cadastro, listagem, edição e exclusão, aumentando gradualmente a complexidade.
-- **Conteúdo novo:** aprendizado de conceitos e tecnologias diferentes a cada semana.
-- **Projeto semanal:** aplicação prática dos conhecimentos adquiridos.
+**Dia 02 | CRUD 02**
+- Sistema de gerenciamento de restaurante.
+
+**Dia 03 | CRUD 03**
+- Sistema de gerenciamento de funcionários.
+
+**Dia 04 | Conteúdo novo**
+- LocalStorage: armazenamento de dados no navegador.
+
+**Dia 05 | Conteúdo novo**
+- JSON: stringify, parse e manipulação de dados.
+
+**Projeto da semana: TaskManager**
+- Sistema de gerenciamento de tarefas.
+- Cadastro, edição e exclusão.
+- Categorias e prioridades.
+- Marcar tarefas como concluídas.
+- Persistência com LocalStorage.
+
+## 🟩 Semana 02 | Manipulação de Dados
+
+**Dia 06 | CRUD 04**
+- Sistema de gerenciamento de produtos de uma loja.
+
+**Dia 07 | CRUD 05**
+- Sistema de agendamento de consultas.
+
+**Dia 08 | CRUD 06**
+- Sistema de gerenciamento de veículos de uma concessionária.
+
+**Dia 09 | Conteúdo novo**
+- Fetch API e requisições HTTP.
+
+**Dia 10 | Conteúdo novo**
+- Async/Await, Promises e tratamento de erros.
+
+**Projeto da semana: MovieCatalog**
+- Catálogo de filmes.
+- Buscar filmes através de API.
+- Exibir informações.
+- Pesquisar por título.
+- Criar lista de favoritos.
+- Salvar favoritos no LocalStorage.
+
+## 🟪 Semana 03 | Introdução ao Backend
+
+**Dia 11 | CRUD 07**
+- API de gerenciamento de produtos.
+
+**Dia 12 | CRUD 08**
+- API de gerenciamento de funcionários.
+
+**Dia 13 | CRUD 09**
+- API de gerenciamento de pedidos.
+
+**Dia 14 | Conteúdo novo**
+- Node.js e módulos.
+
+**Dia 15 | Conteúdo novo**
+- Express, rotas e métodos HTTP.
+
+**Projeto da semana: OrderManager**
+- Sistema de gerenciamento de pedidos.
+- Cadastro e listagem.
+- Edição e exclusão.
+- Atualização de status.
+- Frontend integrado com API própria.
+
+## 🟧 Semana 04 | Banco de Dados e Full Stack
+
+**Dia 16 | CRUD 10**
+- Sistema de gerenciamento de estoque com PostgreSQL.
+
+**Dia 17 | CRUD 11**
+- Sistema de cadastro de fornecedores com PostgreSQL.
+
+**Dia 18 | CRUD 12**
+- Sistema de gerenciamento de vendas com PostgreSQL.
+
+**Dia 19 | Conteúdo novo**
+- PostgreSQL: relacionamentos, chaves primárias e estrangeiras.
+
+**Dia 20 | Conteúdo novo**
+- Integração Node.js + PostgreSQL utilizando a biblioteca pg.
+
+**Projeto da semana: StockManager**
+- Sistema completo de gerenciamento de estoque.
+- Cadastro de produtos.
+- Cadastro de categorias e fornecedores.
+- Controle de quantidade.
+- Edição e exclusão.
+- Pesquisa de produtos.
+- Integração com PostgreSQL.
+
+---
+
+# 🏁 Finalização
+
+Após os 20 dias de atividades, utilizar os dias restantes para:
+
+- Revisar os projetos.
+- Corrigir bugs.
+- Melhorar a organização do código.
+- Documentar os repositórios.
+- Apresentar os resultados.
+
+---
 
 ## 🛠️ Tecnologias
 
-As tecnologias serão definidas conforme os conteúdos e desafios de cada semana.
-
-Possíveis ferramentas e tecnologias:
 - HTML5
 - CSS3
 - JavaScript
 - Node.js
 - Express
 - PostgreSQL
-- Git e GitHub
+- Git
+- GitHub
 
-## 🤝 Trabalho em equipe
+## 🤝 Desenvolvimento em dupla
 
-O projeto será desenvolvido em dupla, incentivando a colaboração, a divisão de tarefas e a troca de conhecimentos.
+O projeto será desenvolvido em colaboração, utilizando Git e GitHub para versionamento e organização do código.
 
-Utilizaremos o GitHub para:
-- Versionamento de código.
-- Registro de alterações.
-- Organização das atividades.
-- Compartilhamento dos projetos.
+As responsabilidades serão alternadas entre desenvolvimento, testes e revisão de código.
 
-## 📈 Filosofia
+## 📌 Organização
 
-Não se trata apenas de escrever código, mas de desenvolver a capacidade de resolver problemas, aprender continuamente e transformar conhecimento em projetos reais.
+Cada semana terá:
 
-**Planeje. Estude. Pratique. Evolua.**
+- 3 desafios de CRUD.
+- 2 conteúdos novos.
+- 1 projeto prático que deverá aplicar os conhecimentos adquiridos durante a semana.
 
+Os projetos serão desenvolvidos progressivamente ao longo dos cinco dias.
 
+## 🚀 Resultado esperado
+
+- 12 sistemas CRUD.
+- 8 conteúdos novos estudados.
+- 4 projetos práticos.
+- Experiência com Frontend e Backend.
+- Experiência com PostgreSQL.
+- Prática de desenvolvimento colaborativo.
+
+**PLANEJE. ESTUDE. PRATIQUE. EVOLUA.**
