@@ -4,6 +4,10 @@ let produtos = [
 
 let btnCadastrar = document.getElementById("cadastrarProduto");
 let listaProdutos = document.getElementById("listaProdutos");
+let totalProdutos = document.getElementById("totalProdutos");
+let totalEstoque = document.getElementById("totalEstoque");
+let estoqueBaixo = document.getElementById("estoqueBaixo");
+
 let Editando = false;
 let idEditando = null;
 let proximoId = 2;
@@ -62,11 +66,19 @@ function mostrarProdutos() {
   listaProdutos.innerHTML = ``;
 
   for (let produto of produtos) {
+
+    let classeEstoque = "";
+
+    if (produto.estoque <= 5) {
+        classeEstoque = "estoqueBaixo";
+    }
+
+
     listaProdutos.innerHTML += `
-            <li class="produto">
+            <li class="produto ${classeEstoque}">
     <div>
         <h3>${produto.nome}</h3>
-        <p>Categoria: ${produto.categoria}</p>
+        <p">Categoria: ${produto.categoria}</p>
         <p>Quantidade: ${produto.estoque}</p>
         <p>Preço: R$${produto.preco.toFixed(2)}</p>
     </div>
@@ -77,7 +89,31 @@ function mostrarProdutos() {
     </div>
 </li>
         `;
+
   }
+
+  totalProdutos.textContent = produtos.length;
+
+  let estoqueTotal = 0;
+
+  for (let produto of produtos) {
+    estoqueTotal += produto.estoque;
+  }
+
+  totalEstoque.textContent = estoqueTotal;
+
+
+let Baixo = 0;
+
+for(let produto of produtos){
+  if(produto.estoque <= 5 ){
+    Baixo++;
+  }
+}
+
+estoqueBaixo.textContent = Baixo
+
+
 }
 
 function editar(id) {
