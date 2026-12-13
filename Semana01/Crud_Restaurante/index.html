@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante - Sistema</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h1>Meu Restaurante</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#cadastro">Cadastrar prato</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+        <div class="cadastro" id="cadastro">
+            <h2>Cadastrar prato</h2>
+
+            <label for="nomePrato">Nome do prato</label>
+            <input type="text" id="nomePrato" placeholder="Ex: Pizza">
+
+            <label for="categoriaPrato">Categoria</label>
+            <select id="categoriaPrato">
+                <option value="">Selecione</option>
+                <option value="Pizza">Pizza</option>
+                <option value="Lanche">Lanche</option>
+                <option value="Bebida">Bebida</option>
+                <option value="Sobremesa">Sobremesa</option>
+            </select>
+
+            <label for="precoPrato">Preço</label>
+            <input type="number" id="precoPrato" placeholder="Ex: 35">
+
+            <label for="disponibilidadePrato">Disponibilidade</label>
+            <select id="disponibilidadePrato">
+                <option value="">Selecione</option>
+                <option value="Disponível">Disponível</option>
+                <option value="Indisponível">Indisponível</option>
+            </select>
+
+            <button type="button" id="btnCadastrar">Cadastrar prato</button>
+        </div>
+
+        <div class="cardapio" id="cardapio">
+            <h2>Cardápio cadastrado</h2>
+
+            <ol id="listaPratos">
+                <!-- Os pratos aparecerão aqui --->
+                
+
+            </ol>
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Meu Restaurante - Sistema de gerenciamento</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

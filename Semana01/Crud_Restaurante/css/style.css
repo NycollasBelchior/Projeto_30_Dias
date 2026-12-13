@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Cabeçalho */
+
+.cabecalho {
+    background-color: #8b1e1e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin-bottom: 15px;
+}
+
+.cabecalho ul {
+    list-style: none;
+}
+
+.cabecalho li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.cabecalho a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Cadastro */
+
+.cadastro {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.cadastro h2 {
+    margin-bottom: 20px;
+}
+
+.cadastro label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.cadastro input,
+.cadastro select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.cadastro button {
+    background-color: #8b1e1e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Cardápio */
+
+.cardapio {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.cardapio h2 {
+    margin-bottom: 20px;
+}
+
+#listaPratos {
+    padding-left: 25px;
+}
+
+#listaPratos li {
+    background-color: #c2c2c2;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+#listaPratos:hover li{
+    background-color: #c2c2c2;
+    border: 1px solid #1f1f1f;
+}
+
+.prato{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.prato div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}   
+
+.prato button{
+    width: 70px;
+    height: 40px;  
+}
+
+.botaoExcluir{
+    background-color: #a16464;
+}
+.botaoExcluir:hover{
+    background-color: #8f5555;
+    transition: 0.1s;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.botaoEditar{
+    background-color: cadetblue;
+}
+.botaoEditar:hover{
+    background-color: rgb(82, 138, 139);
+    transition: 0.1s;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+/* Rodapé */
+
+.rodape {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
