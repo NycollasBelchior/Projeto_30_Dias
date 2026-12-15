@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo LocalStorage</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/localStorage.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <span>Caderno de Estudos • 14/12/2026</span>
+        <h1>Estudando LocalStorage</h1>
+        <p>O que aprendi sobre armazenamento de dados com JavaScript.</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+            <h2>O que eu aprendi</h2>
+
+            <p>
+                O LocalStorage é um recurso do navegador que permite
+                armazenar informações mesmo depois de atualizar ou
+                fechar uma página.
+            </p>
+
+            <p>
+                Durante este estudo, aprendi a salvar, recuperar e remover
+                informações utilizando JavaScript, além de trabalhar
+                com arrays e objetos através do JSON.
+            </p>
+
+            <h3>Comandos mais utilizados</h3>
+
+            <div class="codigo">
+                <code>localStorage.setItem("pessoas", JSON.stringify(pessoas))</code>
+                <code>JSON.parse(localStorage.getItem("pessoas"))</code>
+                <code>localStorage.removeItem("pessoas")</code>
+                <code>localStorage.clear()</code>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Exemplo prático: cadastro de pessoas</h2>
+
+            <p>
+                Desenvolvi um pequeno cadastro para praticar o uso do
+                LocalStorage. Adicione pessoas à lista e atualize a página
+                para verificar se os dados continuam salvos.
+            </p>
+
+            <h3>Adicionar pessoa</h3>
+
+            <div class="formulario">
+                <input class="inputInfo" type="text" id="nome"
+                    placeholder="Nome">
+
+                <input class="inputInfo" type="number" id="idade"
+                    placeholder="Idade">
+
+                <button id="cadastrar">Adicionar pessoa</button>
+            </div>
+
+            <h3>Pessoas cadastradas</h3>
+
+            <ul id="pessoasLista"></ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
