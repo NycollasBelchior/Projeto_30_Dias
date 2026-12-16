@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/localStorage.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organize suas tarefas.</p>
+    </header>
+
+    <main>
+
+        <div class="formulario">
+            <h2>Nova tarefa</h2>
+
+            <input type="text" id="nomeTarefa" placeholder="Nome da tarefa">
+
+            <select id="categoriaTarefa">
+                <option value="">Selecione uma categoria</option>
+                <option value="Estudos">Estudos</option>
+                <option value="Trabalho">Trabalho</option>
+                <option value="Pessoal">Pessoal</option>
+            </select>
+
+            <button id="btnCadastrar">Cadastrar tarefa</button>
+        </div>
+
+        <div class="tarefas">
+            <h2>Minhas tarefas</h2>
+
+            <ul id="listaTarefas">
+                
+            </ul>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>TaskFlow | Gerenciador de tarefas</p>
+    </footer>
+
+</body>
+</html>
