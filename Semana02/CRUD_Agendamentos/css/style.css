@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.formulario, .lista-container {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #334155;
+    border-radius: 7px;
+    background: #0f172a;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3b82f6;
+}
+
+button {
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.cabecalho, .agendamento {
+    display: grid;
+    grid-template-columns: 40px 1fr 1fr 1fr 1fr 120px;
+    gap: 10px;
+    align-items: center;
+    padding: 15px;
+}
+
+.cabecalho {
+    color: #94a3b8;
+    font-size: 13px;
+    border-bottom: 1px solid #334155;
+}
+
+.agendamento {
+    background: #263449;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.acoes {
+    display: flex;
+    gap: 5px;
+}
+
+.editar {
+    background: #d97706;
+    padding: 8px;
+}
+
+.excluir {
+    background: #dc2626;
+    padding: 8px;
+}
+
+@media (max-width: 750px) {
+    .lista-container {
+        overflow-x: auto;
+    }
+
+    .cabecalho, .agendamento {
+        min-width: 750px;
+    }
+}

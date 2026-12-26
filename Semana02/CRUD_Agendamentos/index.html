@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <h1>Meus Agendamentos</h1>
+        <p class="subtitulo">Organize seus compromissos</p>
+
+        <div id="formAgendamento" class="formulario">
+
+            <h2>Novo agendamento</h2>
+
+            <label>Nome</label>
+            <input type="text" id="nome" placeholder="Nome do cliente">
+
+            <label>Data</label>
+            <input type="date" id="data">
+
+            <label>Horário</label>
+            <input type="time" id="horario">
+
+            <label>Descrição</label>
+            <input type="text" id="descricao" placeholder="Descrição do compromisso">
+            <button type="button" id="adicionar">Adicionar agendamento</button>
+
+        </div>
+
+        <div class="lista-container">
+
+            <h2>Lista de agendamentos</h2>
+
+            <div class="cabecalho">
+                <span>ID</span>
+                <span>Nome</span>
+                <span>Data</span>
+                <span>Horário</span>
+                <span>Descrição</span>
+                <span>Ações</span>
+            </div>
+
+            <div id="listaAgendamentos">
+                <!-- JavaScript adiciona os itens aqui -->
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
